@@ -1,0 +1,29 @@
+{
+  "empresa": {
+    "nombre": "InmoHouse",
+    "ciudad": "Zaragoza",
+    "direccion": "Calle Alfonso I, 14, 50003 Zaragoza",
+    "telefono": "+34 976 123 456",
+    "email": "contacto@inmohouse.es",
+    "horario": {
+      "lunes_viernes": "09:00 - 20:00",
+      "sabado": "10:00 - 14:00",
+      "domingo": "Cerrado"
+    },
+    "servicios": [
+      "Compraventa de viviendas",
+      "Alquiler de viviendas",
+      "Tasaciones inmobiliarias",
+      "Asesoramiento hipotecario",
+      "Gestión de contratos"
+    ],
+    "zonas": [
+      "Centro",
+      "Delicias",
+      "Romareda",
+      "Actur",
+      "Las Fuentes",
+      "Arrabal"
+    ]
+  }
+}
